@@ -1,0 +1,5 @@
+{
+  "name": "Dr. Assistant BD",
+  "description": "A clinical decision support tool for doctors in Bangladesh, providing medicine and investigation suggestions based on chief complaints.",
+  "requestFramePermissions": ["camera"]
+}
